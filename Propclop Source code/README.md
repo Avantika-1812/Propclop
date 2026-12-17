@@ -1,4 +1,4 @@
-# propclop
+# Propclop
 
 A real-estate marketplace for India. Every listing is reviewed by propclop before it goes live.
 
